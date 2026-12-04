@@ -368,3 +368,14 @@
   background: #1d4ed8;
   border-color: #1d4ed8;
 }
+
+/* Efek scroll halus */
+html {
+  scroll-behavior: smooth;
+}
+/* Jarak berhenti scroll dari atas */
+#menu-hari-ini,
+#menu-mingguan,
+#masukan {
+  scroll-margin-top: 30px;
+}
