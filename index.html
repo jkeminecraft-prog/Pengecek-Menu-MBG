@@ -1,1 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BGN – Menu MBG Harian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <div class="brand">
+        <img class="brand__logo"    src="https://th.bing.com/th/id/OIP.pYwJRrl6wkhPLDYcq9JY5wHaFl?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Logo BGN"> 
+        <div>
+          <p class="brand__title">BGN</p>
+          <p class="brand__subtitle">MENU MBG HARIAN</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#menu-hari-ini" class="nav__link nav__link--active">Menu hari ini</a>
+        <a href="#menu-mingguan" class="nav__link">Menu mingguan</a>
+        <a href="#masukan" class="nav__link">Masukan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div>
+        <p class="eyebrow">MAKAN BERGIZI. HARI LEBIH BAIK.</p>
+        <h1 class="hero__title">Gizi seimbang, setiap hari.</h1>
+        <p class="hero__text">Lihat menu Makan Bergizi Gratis hari ini dan menu untuk hari berikutnya.</p>
+      </div>
+      <span class="pill pill--gray">Contoh menu · Pratinjau</span>
+    </section>
+
+    <!-- LOCATION PICKER -->
+    <section class="container">
+      <div class="location card">
+        <h2 class="location__title">Temukan menu di wilayah Anda</h2>
+        <p class="location__text">Menu berbeda di setiap wilayah. Pilih wilayah untuk melihat menu harian dan mingguan.</p>
+
+        <div class="location__fields">
+          <div class="field">
+            <label for="provinsi">Provinsi</label>
+            <select id="provinsi"><option value="">Pilih provinsi</option></select>
+          </div>
+          <div class="field">
+            <label for="kota">Kota / Kabupaten</label>
+            <select id="kota"><option value="">Pilih kota atau kabupaten</option></select>
+          </div>
+          <div class="field">
+            <label for="kecamatan">Kecamatan</label>
+            <select id="kecamatan"><option value="">Pilih kecamatan</option></select>
+          </div>
+          <button type="button" class="btn btn--primary location__btn">Lihat menu lokal</button>
+        </div>
+
+        <p class="location__note">Belum ada wilayah dipilih · Menu di bawah hanya contoh, bukan menu untuk semua wilayah.</p>
+      </div>
+    </section>
+
+    <!-- TODAY'S MENU -->
+    <section class="container section" id="menu-hari-ini">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">Menu hari ini</h2>
+          <p class="section__date">Jumat, 13 November 2026</p>
+        </div>
+        <span class="pill pill--green">Makan siang</span>
+      </div>
+
+      <article class="meal card">
+        <img class="meal__photo" src="meal.jpg" alt="Ayam panggang dengan nasi dan sayuran">
+        <div class="meal__body">
+          <span class="pill pill--green">BERGIZI &amp; LEZAT</span>
+          <h3 class="meal__title">Ayam panggang &amp; nasi</h3>
+          <p class="meal__desc">Sepiring warna dan gizi untuk menemani hari Anda.</p>
+
+          <dl class="meal__items">
+            <div><dt>LAUK UTAMA</dt><dd>Ayam panggang</dd></div>
+            <div><dt>MAKANAN POKOK</dt><dd>Nasi putih</dd></div>
+            <div><dt>SAYURAN</dt><dd>Wortel &amp; buncis</dd></div>
+            <div><dt>BUAH &amp; MINUMAN</dt><dd>Jeruk &amp; air putih</dd></div>
+          </dl>
+
+          <hr class="meal__divider">
+          <p class="meal__note">Catatan alergi: periksa bahan makanan dengan penyedia makanan Anda.</p>
+          <p class="meal__note">Rincian gizi akan ditambahkan setelah diverifikasi.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- WEEKLY MENU -->
+    <section class="container section" id="menu-mingguan">
+      <div class="section__head section__head--center">
+        <h2 class="section__title">Sekilas menu minggu ini</h2>
+        <span class="week-range">09–13 NOV 2026</span>
+      </div>
+
+      <div class="week">
+        <article class="day">
+          <p class="day__name">SEN</p>
+          <p class="day__date">09 Nov</p>
+          <h3 class="day__meal">Sup ayam</h3>
+          <p class="day__side">Nasi · aneka sayuran</p>
+          <p class="day__side">Pisang · Air putih</p>
+        </article>
+        <article class="day">
+          <p class="day__name">SEL</p>
+          <p class="day__date">10 Nov</p>
+          <h3 class="day__meal">Ikan panggang</h3>
+          <p class="day__side">Nasi · tumis bayam</p>
+          <p class="day__side">Pepaya · Air putih</p>
+        </article>
+        <article class="day">
+          <p class="day__name">RAB</p>
+          <p class="day__date">11 Nov</p>
+          <h3 class="day__meal">Tempe &amp; telur</h3>
+          <p class="day__side">Nasi · sup sayuran</p>
+          <p class="day__side">Melon · Air putih</p>
+        </article>
+        <article class="day">
+          <p class="day__name">KAM</p>
+          <p class="day__date">12 Nov</p>
+          <h3 class="day__meal">Semur ayam</h3>
+          <p class="day__side">Nasi · buncis</p>
+          <p class="day__side">Semangka · Air putih</p>
+        </article>
+        <article class="day day--today">
+          <p class="day__name">JUM</p>
+          <p class="day__date">13 Nov</p>
+          <span class="pill pill--blue day__badge">Hari ini</span>
+          <h3 class="day__meal">Ayam panggang</h3>
+          <p class="day__side">Nasi · wortel &amp; buncis</p>
+          <p class="day__side">Jeruk · Air putih</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section class="feedback" id="masukan">
+      <div class="container feedback__inner">
+        <div class="feedback__intro">
+          <p class="feedback__eyebrow">SUARA ANDA BERARTI</p>
+          <h2 class="feedback__title">Menu lebih baik,<br>berkat masukan Anda.</h2>
+          <p class="feedback__text">Ceritakan tentang makanan hari ini. Masukan Anda membantu kami menyajikan makanan yang lebih baik.</p>
+        </div>
+
+        <form class="feedback__form" onsubmit="return false">
+          <h3 class="feedback__question">Bagaimana makanan hari ini?</h3>
+          <div class="ratings">
+            <button type="button" class="rating">Sangat suka</button>
+            <button type="button" class="rating">Cukup baik</button>
+            <button type="button" class="rating">Perlu ditingkatkan</button>
+          </div>
+
+          <label class="feedback__label" for="catatan">Ada hal lain yang ingin disampaikan? (opsional)</label>
+          <textarea id="catatan" placeholder="Ceritakan tentang rasa, porsi, atau variasi menu…"></textarea>
+
+          <div class="feedback__actions">
+            <p class="feedback__privacy">Mohon jangan sertakan informasi pribadi.</p>
+            <button type="submit" class="btn btn--primary">Kirim masukan</button>
+          </div>
+        </form>
+      </div>
+      <div class="container"><hr class="feedback__divider"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <section class="contact">
+      <div class="container">
+        <h2 class="contact__title">Hubungi kami</h2>
+        <div class="contact__grid">
+          <div>
+            <p class="contact__label">TELEPON / WHATSAPP</p>
+            <a class="contact__value" href="tel:08123445678">08123445678</a>
+          </div>
+          <div>
+            <p class="contact__label">SUREL</p>
+            <a class="contact__value" href="mailto:bgn@gmail.com">bgn@gmail.com</a>
+          </div>
+          <div>
+            <p class="contact__label">MEDIA SOSIAL KAMI</p>
+            <p class="contact__value contact__value--sm">
+              <a href="#">Instagram</a> &nbsp;·&nbsp; <a href="#">Facebook</a> &nbsp;·&nbsp; <a href="#">TikTok</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container footer__bottom">
+      <hr class="footer__divider">
+      <div class="footer__row">
+        <p class="footer__brand">BGN &nbsp;/&nbsp; Menu MBG Harian</p>
+        <p class="footer__disclaimer">Menu ini hanya contoh. Konfirmasikan menu dan alergen kepada penyedia makanan.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
