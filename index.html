@@ -43,28 +43,45 @@
     <!-- LOCATION PICKER -->
     <section class="container">
       <div class="location card">
-        <h2 class="location__title">Temukan menu di wilayah Anda</h2>
-        <p class="location__text">Menu berbeda di setiap wilayah. Pilih wilayah untuk melihat menu harian dan mingguan.</p>
-
+        <h2 class="location__title">
+          Temukan menu di wilayah Anda
+        </h2>
+    
+        <p class="location__text">
+          Menu berbeda di setiap wilayah. Pilih wilayah untuk melihat menu harian dan mingguan.
+        </p>
+    
         <div class="location__fields">
+    
           <div class="field">
             <label for="provinsi">Provinsi</label>
-            <select id="provinsi"><option value="">Pilih provinsi</option></select>
+            <select id="provinsi">
+              <option value="">Pilih provinsi</option>
+            </select>
           </div>
+    
           <div class="field">
             <label for="kota">Kota / Kabupaten</label>
-            <select id="kota"><option value="">Pilih kota atau kabupaten</option></select>
+            <select id="kota" disabled>
+              <option value="">Pilih kota atau kabupaten</option>
+            </select>
           </div>
+    
           <div class="field">
             <label for="kecamatan">Kecamatan</label>
-            <select id="kecamatan"><option value="">Pilih kecamatan</option></select>
+            <select id="kecamatan" disabled>
+              <option value="">Pilih kecamatan</option>
+            </select>
           </div>
-          <button type="button" class="btn btn--primary location__btn">Lihat menu lokal</button>
+    
+          <button type="button" class="btn btn--primary location__btn">
+            Lihat menu lokal
+          </button>
+    
         </div>
-
-        <p class="location__note">Belum ada wilayah dipilih · Menu di bawah hanya contoh, bukan menu untuk semua wilayah.</p>
       </div>
     </section>
+    
 
     <!-- TODAY'S MENU -->
     <section class="container section" id="menu-hari-ini">
@@ -77,7 +94,7 @@
       </div>
 
       <article class="meal card">
-        <img class="meal__photo" src="meal.jpg" alt="Ayam panggang dengan nasi dan sayuran">
+        <img class="meal__photo" src="https://png.pngtree.com/background/20240826/original/pngtree-baked-chicken-fillet-with-rice-and-vegetables-rice-cooking-vegetable-photo-picture-image_10238986.jpg" alt="Nampan makan siang berisi ayam panggang, nasi, sayuran, dan jeruk">
         <div class="meal__body">
           <span class="pill pill--green">BERGIZI &amp; LEZAT</span>
           <h3 class="meal__title">Ayam panggang &amp; nasi</h3>
@@ -107,35 +124,35 @@
       <div class="week">
         <article class="day">
           <p class="day__name">SEN</p>
-          <p class="day__date">09 Nov</p>
+          <p class="day__date">30 Nov</p>
           <h3 class="day__meal">Sup ayam</h3>
           <p class="day__side">Nasi · aneka sayuran</p>
           <p class="day__side">Pisang · Air putih</p>
         </article>
         <article class="day">
           <p class="day__name">SEL</p>
-          <p class="day__date">10 Nov</p>
+          <p class="day__date">01 Des</p>
           <h3 class="day__meal">Ikan panggang</h3>
           <p class="day__side">Nasi · tumis bayam</p>
           <p class="day__side">Pepaya · Air putih</p>
         </article>
         <article class="day">
           <p class="day__name">RAB</p>
-          <p class="day__date">11 Nov</p>
+          <p class="day__date">02 Des</p>
           <h3 class="day__meal">Tempe &amp; telur</h3>
           <p class="day__side">Nasi · sup sayuran</p>
           <p class="day__side">Melon · Air putih</p>
         </article>
         <article class="day">
           <p class="day__name">KAM</p>
-          <p class="day__date">12 Nov</p>
+          <p class="day__date">03 Des</p>
           <h3 class="day__meal">Semur ayam</h3>
           <p class="day__side">Nasi · buncis</p>
           <p class="day__side">Semangka · Air putih</p>
         </article>
         <article class="day day--today">
           <p class="day__name">JUM</p>
-          <p class="day__date">13 Nov</p>
+          <p class="day__date">04 Des</p>
           <span class="pill pill--blue day__badge">Hari ini</span>
           <h3 class="day__meal">Ayam panggang</h3>
           <p class="day__side">Nasi · wortel &amp; buncis</p>
@@ -206,6 +223,10 @@
       </div>
     </div>
   </footer>
+</footer>
 
+<script src="./script.js"></script>
+</body>
+</html>
 </body>
 </html>
